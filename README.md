@@ -60,7 +60,6 @@ Hospital readmissions are costly and often preventable. This project analyzes a 
 
 ## How to run
 
-### Option A — Run the notebook (recommended)
 1. Create and activate a virtual environment.
 2. Install dependencies.
 3. Launch Jupyter and run `notebooks/notebook.ipynb`.
